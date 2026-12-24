@@ -1,0 +1,508 @@
+{
+ "healthy": {
+  "match": [
+   "healthy",
+   "fresh"
+  ],
+  "name": "Healthy",
+  "name_ur": "صحت مند",
+  "healthy": true,
+  "symptoms": "No clear signs of disease.",
+  "symptoms_ur": "بیماری کی کوئی واضح علامت نہیں۔",
+  "actions": [
+   "Keep checking the field every week.",
+   "Use balanced fertiliser and avoid over-watering."
+  ],
+  "actions_ur": [
+   "ہر ہفتے فصل کا معائنہ کرتے رہیں۔",
+   "کھاد متوازن دیں اور زیادہ پانی سے بچیں۔"
+  ],
+  "crop": "",
+  "treat": [
+   "No spray is needed."
+  ],
+  "treat_ur": [
+   "سپرے کی ضرورت نہیں۔"
+  ]
+ },
+ "aphid": {
+  "match": [
+   "aphid"
+  ],
+  "name": "Aphid",
+  "name_ur": "سست تیلہ",
+  "healthy": false,
+  "symptoms": "Small soft insects in groups, curled and sticky leaves.",
+  "symptoms_ur": "پتوں پر چھوٹے نرم کیڑوں کے جھنڈ، مڑے ہوئے چپچپے پتے۔",
+  "actions": [
+   "Protect natural enemies such as ladybird beetles and watch how fast numbers rise.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "لیڈی برڈ بیٹل جیسے مفید کیڑوں کو بچائیں اور تعداد پر نظر رکھیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "",
+  "treat": [
+   "Insecticide: imidacloprid, thiamethoxam or flonicamid (spray only if numbers are high)."
+  ],
+  "treat_ur": [
+   "کیڑے مار دوا: امیڈاکلوپرڈ، تھایامیتھوکسام یا فلونیکامڈ (صرف تعداد زیادہ ہونے پر سپرے کریں)۔"
+  ]
+ },
+ "armyworm": {
+  "match": [
+   "armyworm",
+   "army worm"
+  ],
+  "name": "Army worm",
+  "name_ur": "لشکری سنڈی",
+  "healthy": false,
+  "symptoms": "Holes and ragged edges; caterpillars feeding in groups.",
+  "symptoms_ur": "پتوں میں سوراخ اور کٹے کنارے؛ سنڈیاں گروہ میں کھاتی ہیں۔",
+  "actions": [
+   "Remove egg masses and young larvae by hand and use light or pheromone traps.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "انڈے اور چھوٹی سنڈیاں ہاتھ سے تلف کریں اور روشنی یا فیرومون پھندے لگائیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "cotton",
+  "treat": [
+   "Insecticide: emamectin benzoate, chlorantraniliprole or spinosad."
+  ],
+  "treat_ur": [
+   "کیڑے مار دوا: ایمامیکٹن بینزویٹ، کلورانٹرانیلیپرول یا سپینوسیڈ۔"
+  ]
+ },
+ "blight": {
+  "match": [
+   "bacterial blight",
+   "bact"
+  ],
+  "name": "Bacterial blight",
+  "name_ur": "بیکٹیریل جھلساؤ",
+  "healthy": false,
+  "symptoms": "Angular water-soaked spots that turn brown or black.",
+  "symptoms_ur": "کونے دار گیلے دھبے جو بھورے یا کالے ہو جاتے ہیں۔",
+  "actions": [
+   "Use clean certified seed, destroy crop residue and avoid overhead watering.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "تصدیق شدہ بیج استعمال کریں، باقیات تلف کریں اور اوپر سے پانی نہ دیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "cotton",
+  "treat": [
+   "Bactericide: copper-based product such as copper oxychloride."
+  ],
+  "treat_ur": [
+   "جراثیم کش: کاپر آکسی کلورائیڈ جیسی تانبے والی دوا۔"
+  ]
+ },
+ "curl": {
+  "match": [
+   "curl"
+  ],
+  "name": "Leaf curl virus",
+  "name_ur": "پتہ مروڑ وائرس",
+  "healthy": false,
+  "symptoms": "Leaves curl, veins thicken, plants stay short. Spread by whitefly.",
+  "symptoms_ur": "پتے مڑ جاتے ہیں، رگیں موٹی اور پودے چھوٹے رہتے ہیں۔ سفید مکھی سے پھیلتا ہے۔",
+  "actions": [
+   "Control whitefly, remove badly infected plants and weeds, and sow tolerant varieties.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "سفید مکھی کو کنٹرول کریں، متاثرہ پودے اور جڑی بوٹیاں تلف کریں اور برداشت والی اقسام کاشت کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "cotton",
+  "treat": [
+   "There is no cure for the virus. Control whitefly with acetamiprid, flonicamid or diafenthiuron."
+  ],
+  "treat_ur": [
+   "وائرس کا علاج نہیں۔ سفید مکھی کے لیے ایسیٹامیپرڈ، فلونیکامڈ یا ڈائی فینتھیورون استعمال کریں۔"
+  ]
+ },
+ "powdery": {
+  "match": [
+   "powdery",
+   "mildew"
+  ],
+  "name": "Powdery mildew",
+  "name_ur": "سفوفی پھپھوندی",
+  "healthy": false,
+  "symptoms": "White powdery patches on leaves.",
+  "symptoms_ur": "پتوں پر سفید سفوف جیسے دھبے۔",
+  "actions": [
+   "Improve air flow and avoid excess nitrogen.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "ہوا کا گزر بہتر بنائیں اور زیادہ نائٹروجن سے بچیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "",
+  "treat": [
+   "Fungicide: wettable sulphur, or propiconazole / tebuconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: گیلا ہونے والا سلفر، یا پروپیکونازول / ٹیبوکونازول۔"
+  ]
+ },
+ "target": {
+  "match": [
+   "target"
+  ],
+  "name": "Target spot",
+  "name_ur": "ٹارگٹ سپاٹ",
+  "healthy": false,
+  "symptoms": "Round brown spots with ring patterns.",
+  "symptoms_ur": "گول بھورے دھبے جن میں دائرے بنے ہوتے ہیں۔",
+  "actions": [
+   "Reduce dense canopy and remove infected residue.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "پودوں کا گھنا پن کم کریں اور متاثرہ باقیات تلف کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "cotton",
+  "treat": [
+   "Fungicide: mancozeb or azoxystrobin."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: مینکوزیب یا ایزوکسی سٹروبن۔"
+  ]
+ },
+ "yellow": {
+  "match": [
+   "yellow rust",
+   "stripe rust"
+  ],
+  "name": "Yellow (stripe) rust",
+  "name_ur": "پیلی کنگی",
+  "healthy": false,
+  "symptoms": "Yellow-orange powder in stripes along the leaf.",
+  "symptoms_ur": "پتے پر دھاریوں کی شکل میں پیلا سفوف۔",
+  "actions": [
+   "Grow resistant varieties and scout often in cool, humid weather.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "قوتِ مدافعت والی اقسام لگائیں اور ٹھنڈے مرطوب موسم میں بار بار معائنہ کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: propiconazole or tebuconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: پروپیکونازول یا ٹیبوکونازول۔"
+  ]
+ },
+ "brown": {
+  "match": [
+   "brown rust",
+   "leaf rust"
+  ],
+  "name": "Brown (leaf) rust",
+  "name_ur": "بھوری کنگی",
+  "healthy": false,
+  "symptoms": "Small round orange-brown pustules scattered on leaves.",
+  "symptoms_ur": "پتوں پر بکھرے چھوٹے گول نارنجی بھورے دانے۔",
+  "actions": [
+   "Grow resistant varieties and sow on time.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "مدافعت والی اقسام بروقت کاشت کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: propiconazole or tebuconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: پروپیکونازول یا ٹیبوکونازول۔"
+  ]
+ },
+ "black": {
+  "match": [
+   "black rust",
+   "stem rust"
+  ],
+  "name": "Black (stem) rust",
+  "name_ur": "کالی کنگی",
+  "healthy": false,
+  "symptoms": "Dark reddish-brown to black pustules, mainly on stems.",
+  "symptoms_ur": "زیادہ تر تنے پر گہرے بھورے سے کالے دانے۔",
+  "actions": [
+   "Report it quickly and grow resistant varieties.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "فوراً محکمہ زراعت کو اطلاع دیں اور مدافعت والی اقسام لگائیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: propiconazole or tebuconazole. Inform the agriculture department."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: پروپیکونازول یا ٹیبوکونازول۔ محکمہ زراعت کو اطلاع دیں۔"
+  ]
+ },
+ "septoria": {
+  "match": [
+   "septoria"
+  ],
+  "name": "Septoria leaf blotch",
+  "name_ur": "سیپٹوریا دھبے",
+  "healthy": false,
+  "symptoms": "Tan blotches with tiny black dots.",
+  "symptoms_ur": "ہلکے بھورے دھبے جن میں باریک کالے نقطے ہوتے ہیں۔",
+  "actions": [
+   "Rotate crops and remove infected residue.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "فصلوں کا ہیر پھیر کریں اور متاثرہ باقیات تلف کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: propiconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: پروپیکونازول۔"
+  ]
+ },
+ "blast": {
+  "match": [
+   "blast"
+  ],
+  "name": "Wheat blast",
+  "name_ur": "گندم کا بلاسٹ",
+  "healthy": false,
+  "symptoms": "Bleached spikes and eye-shaped leaf spots.",
+  "symptoms_ur": "سٹے سفید ہو جاتے ہیں اور پتوں پر آنکھ نما دھبے۔",
+  "actions": [
+   "Use clean seed and report suspected cases immediately.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "صاف بیج استعمال کریں اور شبہ ہو تو فوراً اطلاع دیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: trifloxystrobin + tebuconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: ٹرائی فلوکسی سٹروبن + ٹیبوکونازول۔"
+  ]
+ },
+ "rootrot": {
+  "match": [
+   "root rot"
+  ],
+  "name": "Common root rot",
+  "name_ur": "جڑ کی سڑن",
+  "healthy": false,
+  "symptoms": "Dark rotted roots and weak plants.",
+  "symptoms_ur": "جڑیں کالی اور گلی ہوئی، پودے کمزور۔",
+  "actions": [
+   "Rotate crops, treat seed and avoid water stress.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "فصل بدلیں، بیج کو دوا لگائیں اور پانی کی کمی نہ ہونے دیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Seed treatment with a fungicide (for example carboxin + thiram) before sowing next time."
+  ],
+  "treat_ur": [
+   "اگلی کاشت سے پہلے بیج کو پھپھوندی کش (مثلاً کاربوکسن + تھائیرم) لگائیں۔"
+  ]
+ },
+ "fusarium": {
+  "match": [
+   "fusarium",
+   "head blight",
+   "scab"
+  ],
+  "name": "Fusarium head blight",
+  "name_ur": "فیوزیریم سٹے کا جھلساؤ",
+  "healthy": false,
+  "symptoms": "Bleached spikelets with pinkish mould.",
+  "symptoms_ur": "سٹے کے دانے سفید اور گلابی پھپھوندی۔",
+  "actions": [
+   "Rotate away from maize and keep grain dry.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "مکئی کے بعد گندم سے گریز کریں اور دانے خشک رکھیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide at flowering: tebuconazole or prothioconazole."
+  ],
+  "treat_ur": [
+   "پھول کے وقت پھپھوندی کش: ٹیبوکونازول یا پروتھیوکونازول۔"
+  ]
+ },
+ "leafblight": {
+  "match": [
+   "blight"
+  ],
+  "name": "Leaf blight",
+  "name_ur": "پتوں کا جھلساؤ",
+  "healthy": false,
+  "symptoms": "Long brown dead patches on leaves.",
+  "symptoms_ur": "پتوں پر لمبے بھورے خشک دھبے۔",
+  "actions": [
+   "Use healthy seed and balanced fertiliser.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "صحت مند بیج اور متوازن کھاد استعمال کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: mancozeb or propiconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: مینکوزیب یا پروپیکونازول۔"
+  ]
+ },
+ "mite": {
+  "match": [
+   "mite"
+  ],
+  "name": "Mites",
+  "name_ur": "مائٹس (جوئیں)",
+  "healthy": false,
+  "symptoms": "Fine pale speckling and yellowing leaves.",
+  "symptoms_ur": "پتوں پر باریک ہلکے نقطے اور پیلاہٹ۔",
+  "actions": [
+   "Avoid drought stress and control grassy weeds.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "پانی کی کمی سے بچائیں اور گھاس نما جڑی بوٹیاں تلف کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "",
+  "treat": [
+   "Acaricide: abamectin."
+  ],
+  "treat_ur": [
+   "مائٹ کش: ابامیکٹن۔"
+  ]
+ },
+ "smut": {
+  "match": [
+   "smut"
+  ],
+  "name": "Smut",
+  "name_ur": "کانگیاری",
+  "healthy": false,
+  "symptoms": "Black powder replaces grain or streaks the leaf.",
+  "symptoms_ur": "دانوں کی جگہ یا پتوں پر کالا سفوف۔",
+  "actions": [
+   "Use treated, certified seed and remove infected plants.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "دوا لگا تصدیق شدہ بیج استعمال کریں اور متاثرہ پودے نکال دیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Seed treatment with tebuconazole or carboxin before sowing."
+  ],
+  "treat_ur": [
+   "بوائی سے پہلے بیج کو ٹیبوکونازول یا کاربوکسن لگائیں۔"
+  ]
+ },
+ "stemfly": {
+  "match": [
+   "stem fly",
+   "stemfly"
+  ],
+  "name": "Stem fly",
+  "name_ur": "تنے کی مکھی",
+  "healthy": false,
+  "symptoms": "Central shoot dries (dead heart).",
+  "symptoms_ur": "درمیانی کونپل سوکھ جاتی ہے۔",
+  "actions": [
+   "Sow on time and remove affected tillers.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "بروقت کاشت کریں اور متاثرہ شاخیں نکال دیں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Seed treatment with imidacloprid; spray only on advice of an agriculture officer."
+  ],
+  "treat_ur": [
+   "بیج کو امیڈاکلوپرڈ لگائیں؛ سپرے صرف محکمہ زراعت کے مشورے پر کریں۔"
+  ]
+ },
+ "tanspot": {
+  "match": [
+   "tan spot"
+  ],
+  "name": "Tan spot",
+  "name_ur": "ٹین سپاٹ",
+  "healthy": false,
+  "symptoms": "Oval tan spots with yellow halo.",
+  "symptoms_ur": "بیضوی ہلکے بھورے دھبے جن کے گرد پیلا ہالہ۔",
+  "actions": [
+   "Rotate crops and manage stubble.",
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "فصل کا ہیر پھیر کریں اور مڈھ تلف کریں۔",
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "wheat",
+  "treat": [
+   "Fungicide: propiconazole."
+  ],
+  "treat_ur": [
+   "پھپھوندی کش: پروپیکونازول۔"
+  ]
+ },
+ "unknown": {
+  "match": [],
+  "name": "Unknown",
+  "name_ur": "نامعلوم",
+  "healthy": false,
+  "symptoms": "No description is stored for this class yet.",
+  "symptoms_ur": "اس قسم کی تفصیل موجود نہیں۔",
+  "actions": [
+   "Consult your local agriculture extension officer before spraying, and follow the product label."
+  ],
+  "actions_ur": [
+   "سپرے سے پہلے محکمہ زراعت کے مقامی افسر سے مشورہ کریں اور دوا کے لیبل پر عمل کریں۔"
+  ],
+  "crop": "",
+  "treat": [
+   "Ask an agriculture officer which product to use."
+  ],
+  "treat_ur": [
+   "کون سی دوا استعمال کرنی ہے، محکمہ زراعت سے پوچھیں۔"
+  ]
+ }
+}
