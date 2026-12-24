@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% macro chart(title, rows) %}
+<section class="card"><h2>{{ title }}</h2>
+{% set top = rows|map(attribute='n')|max if rows else 1 %}
+{% for r in rows %}<div class="bar"><small>{{ r.label }}: {{ r.n }}</small><span style="width:{{ 100*r.n/top }}%"></span></div>
+{% else %}<p>No data yet.</p>{% endfor %}</section>
+{% endmacro %}
+{% block body %}
+<h1>Dashboard</h1>
+<div class="stats">
+ <div class="card"><b>{{ total.n }}</b>Total scans</div>
+ <div class="card"><b>{{ total.n - total.h }}</b>Diseased</div>
+ <div class="card"><b>{{ total.h }}</b>Healthy</div>
+ <div class="card"><b>{{ '%.1f' % (total.c*100) }}%</b>Avg confidence</div>
+</div>
+{{ chart("Scans by crop", crops) }}{{ chart("Detections by class", diseases) }}{{ chart("Scans by day", days) }}
+{% endblock %}

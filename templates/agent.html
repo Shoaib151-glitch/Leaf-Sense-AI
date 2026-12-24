@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Reinforcement learning agent</h1>
+<p>An epsilon-greedy bandit chooses how each photo is shown to the model. It usually picks the action with the highest value and explores another one about {{ (epsilon*100)|int }}% of the time. Your Correct / Wrong answers are the rewards.</p>
+{% for state, rows in states.items() %}
+<section class="card scroll"><h2>Crop selection: {{ state }}</h2>
+<table><tr><th>Action</th><th>Rated scans</th><th>Marked correct</th><th>Value</th></tr>
+{% for r in rows %}<tr><td>{{ r.name }}</td><td>{{ r.n }}</td><td>{{ r.reward }}</td><td>{{ '%.2f' % r.value }}</td></tr>{% endfor %}</table></section>
+{% endfor %}
+{% endblock %}

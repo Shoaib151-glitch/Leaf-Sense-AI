@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Check a cotton or wheat leaf</h1>
+{% if not ready %}<p class="warn">Model not installed yet. Copy <code>model.onnx</code>, <code>labels.json</code> and <code>metrics.json</code> into the <code>model</code> folder.</p>{% endif %}
+<section class="card">
+  <label>Crop <select id="crop"><option value="auto">Auto detect</option><option value="cotton">Cotton</option><option value="wheat">Wheat</option></select></label>
+  <div id="drop" class="drop">Drop a leaf photo here, or<div class="row">
+    <label class="btn">Choose photo<input id="file" type="file" accept="image/*" hidden></label>
+    <button id="cam" class="btn alt" type="button">Use camera</button></div></div>
+  <video id="video" autoplay playsinline hidden></video>
+  <button id="snap" class="btn" type="button" hidden>Take picture</button>
+  <img id="preview" alt="Selected leaf" hidden>
+  <p id="status" role="status"></p>
+</section>
+<section id="result" class="card" hidden></section>
+<script src="/static/app.js"></script>
+{% endblock %}

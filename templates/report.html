@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+<article class="card"><h1>Leaf scan report #{{ s.id }}</h1>
+<p>{{ s.created }}</p><img src="/uploads/{{ s.image }}" alt="Scanned leaf">
+<h2>{{ s.disease }} · {{ s.crop }}</h2><p>Confidence: {{ '%.1f' % (s.confidence*100) }}%</p>
+{% if s.confidence < 0.55 %}<p class="warn">Low confidence: this result may be wrong.</p>{% endif %}
+<h3>Symptoms</h3><p>{{ info.symptoms }}</p><h3>What to do</h3><ul>{% for a in info.actions %}<li>{{ a }}</li>{% endfor %}</ul>
+<div dir="rtl" lang="ur"><h3>{{ info.name_ur }}</h3><p>{{ info.symptoms_ur }}</p><ul>{% for a in info.actions_ur %}<li>{{ a }}</li>{% endfor %}</ul></div>
+<h3>Commonly used treatment</h3><ul>{% for a in info.treat %}<li>{{ a }}</li>{% endfor %}</ul><p class="warn">Ask an agriculture officer for the dose and a locally registered product, and read the label. General information only.</p>
+<h3>Top predictions</h3><ul>{% for t in top3 %}<li>{{ t.name }} ({{ t.crop }}): {{ '%.1f' % (t.p*100) }}%</li>{% endfor %}</ul>
+<button class="btn noprint" onclick="print()">Print / save as PDF</button></article>
+{% endblock %}

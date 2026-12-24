@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Model performance</h1>
+{% if m %}
+<div class="stats">
+ <div class="card"><b>{{ '%.1f' % (m.test_accuracy*100) }}%</b>Test accuracy</div>
+ <div class="card"><b>{{ '%.3f' % m.macro_f1 }}</b>Macro F1</div>
+ <div class="card"><b>{{ m.n_train + m.n_val + m.n_test }}</b>Images</div>
+ <div class="card"><b>{{ m.per_class|length }}</b>Classes</div>
+</div>
+<p>{{ m.model }}, {{ m.epochs }} epochs. Train {{ m.n_train }}, validation {{ m.n_val }}, test {{ m.n_test }}.</p>
+<div class="card scroll"><table><tr><th>Class</th><th>Precision</th><th>Recall</th><th>F1</th><th>Images</th></tr>
+{% for name, r in m.per_class.items() %}<tr><td>{{ name.replace('__', ': ') }}</td><td>{{ '%.2f' % r.precision }}</td><td>{{ '%.2f' % r.recall }}</td><td>{{ '%.2f' % r['f1-score'] }}</td><td>{{ r.support|int }}</td></tr>{% endfor %}
+</table></div>
+<img src="/model-file/training_curves.png" alt="Training curves"><img src="/model-file/confusion_matrix.png" alt="Confusion matrix">
+{% else %}<p class="warn">No metrics yet. Train the model first.</p>{% endif %}
+{% endblock %}

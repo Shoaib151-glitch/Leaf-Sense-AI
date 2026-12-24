@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Scan history</h1>
+<p><input id="search" placeholder="Search crop or disease"> <a class="btn alt" href="/history.csv">Export CSV</a></p>
+{% for s in scans %}
+<article class="card item"><img src="/uploads/{{ s.image }}" alt="">
+  <div class="grow"><b>{{ s.disease }}</b> · {{ s.crop }}<br><small>{% if user.role == 'admin' %}{{ s.username or 'old scan' }} · {% endif %}{{ s.created }} · {{ '%.1f' % (s.confidence*100) }}%</small></div>
+  <a href="/report/{{ s.id }}">Report</a> <button class="btn danger" data-id="{{ s.id }}">Delete</button></article>
+{% else %}<p>No scans yet.</p>{% endfor %}
+<script>
+document.getElementById("search").oninput = e => document.querySelectorAll(".item").forEach(a =>
+  a.style.display = a.querySelector(".grow").textContent.toLowerCase().includes(e.target.value.toLowerCase()) ? "" : "none");
+document.querySelectorAll("[data-id]").forEach(b => b.onclick = async () => {
+  if (!confirm("Delete this scan?")) return;
+  await fetch(`/history/${b.dataset.id}/delete`, { method: "POST", headers: { "X-CSRF-Token": document.querySelector("meta[name=csrf]").content } });
+  b.closest("article").remove();
+});
+</script>
+{% endblock %}

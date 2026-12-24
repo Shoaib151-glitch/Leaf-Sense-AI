@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Disease library</h1>
+{% for i in items %}
+<details class="card"><summary><b>{{ i.name }}</b> {% if i.crop %}· {{ i.crop }}{% endif %} · <span dir="rtl" lang="ur">{{ i.name_ur }}</span></summary>
+<p>{{ i.symptoms }}</p><ul>{% for a in i.actions %}<li>{{ a }}</li>{% endfor %}</ul><p><b>Commonly used treatment:</b> {{ i.treat|join(' ') }}</p>
+<div dir="rtl" lang="ur"><p>{{ i.symptoms_ur }}</p><ul>{% for a in i.actions_ur %}<li>{{ a }}</li>{% endfor %}</ul></div></details>
+{% endfor %}
+{% endblock %}

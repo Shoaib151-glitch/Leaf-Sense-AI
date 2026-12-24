@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Admin</h1>
+<section class="card scroll"><h2>Users</h2>
+<table><tr><th>ID</th><th>Username</th><th>Role</th><th>Registered</th><th>Scans</th><th></th></tr>
+{% for u in users %}<tr><td>{{ u.id }}</td><td>{{ u.username }}</td><td>{{ u.role }}</td><td>{{ u.created }}</td><td>{{ u.scans }}</td>
+<td>{% if u.id != user.id %}<button class="btn danger" data-uid="{{ u.id }}" data-name="{{ u.username }}">Delete</button>{% endif %}</td></tr>{% endfor %}
+</table>
+{% if old %}<p><small>{{ old }} older scan(s) belong to no user and are visible to admins only.</small></p>{% endif %}
+<p><a class="btn alt" href="/history">View all scans</a> <a class="btn alt" href="/history.csv">Export all scans (CSV)</a></p></section>
+<script>
+const token = document.querySelector('meta[name=csrf]').content;
+document.querySelectorAll("[data-uid]").forEach(b => b.onclick = async () => {
+  if (!confirm(`Delete user ${b.dataset.name} and all of their scans?`)) return;
+  const res = await fetch(`/admin/users/${b.dataset.uid}/delete`, { method: "POST", headers: { "X-CSRF-Token": token } });
+  if (res.ok) location.reload(); else alert((await res.json()).error || "Could not delete.");
+});
+</script>
+{% endblock %}
