@@ -1,0 +1,25 @@
+:root{--g:#1f7a45;--bg:#f4f8f2;--card:#fff;--fg:#17251b}
+@media(prefers-color-scheme:dark){:root{--bg:#101712;--card:#1a241d;--fg:#e8f1ea}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.5}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;background:var(--g);padding:12px 16px}
+header a{color:#fff;text-decoration:none}.brand{font-weight:700;font-size:1.2rem}nav{display:flex;flex-wrap:wrap;gap:16px}
+main{max-width:800px;margin:auto;padding:16px}footer{text-align:center;padding:24px;opacity:.7;font-size:.85rem}
+a{color:var(--g)}img,video{max-width:100%;max-height:420px;display:block;margin:12px auto;border-radius:8px}
+.card{background:var(--card);border-radius:12px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #0002}
+.drop{border:2px dashed var(--g);border-radius:12px;padding:28px;text-align:center;margin-top:12px}.drop.over{background:#1f7a4522}
+.row{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--g);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer;text-decoration:none;font:inherit;margin:4px}
+.btn.alt{background:#5b6b60}.btn.danger{background:#a83232}.right{float:right}
+input,select{font:inherit;padding:8px;border-radius:8px;border:1px solid #8886}
+.good{color:#2e9e58}.bad{color:#d0562b}.warn{background:#fff3cd;color:#664d03;padding:12px;border-radius:8px}
+.bar{margin:8px 0}.bar small{display:block}.bar span{display:block;height:10px;background:var(--g);border-radius:5px;min-width:2px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.stats b{display:block;font-size:1.8rem}
+.item{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.item img{width:70px;height:70px;object-fit:cover;margin:0}.grow{flex:1}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:5px;border-bottom:1px solid #8884}
+@media print{header,footer,.noprint{display:none}.card{box-shadow:none}}
+[hidden]{display:none!important}
+
+.narrow{max-width:420px;margin:24px auto}label{display:block;margin:10px 0}label input{display:block;width:100%;margin-top:4px}
+.inline{display:inline-flex;gap:8px;align-items:center;margin:0}.who{color:#fff;opacity:.85}
+.linkbtn{background:none;border:1px solid #fff8;color:#fff;border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
